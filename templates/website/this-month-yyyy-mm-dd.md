@@ -1,5 +1,5 @@
 +++
-title = "This Month in Redox - (Month) 2024"
+title = "This Month in Redox - (Month) (Year)"
 author = "Ribbon and Ron Williams"
 date = "yyyy-mm-dd"
 +++
@@ -14,6 +14,11 @@ If you would like to support Redox, please consider donating or buying some merc
 - [Patreon](https://www.patreon.com/redox_os)
 - [Merch](https://redox-os.creator-spring.com/)
 
+## Join us on Matrix Chat
+
+If you want to contribute, give feedback or just listen in to the conversation,
+join us on [Matrix Chat](https://matrix.to/#/#redox-join:matrix.org).
+
 <!--
 ## Discussion
 
@@ -23,9 +28,9 @@ Here are some links to discussion about this news post:
 - [Fosstodon @soller]()
 - [Patreon]()
 - [Phoronix]()
-- [Reddit /r/pop\_os]()
 - [Reddit /r/redox]()
 - [Reddit /r/rust]()
-- [Twitter @redox\_os]()
-- [Twitter @jeremy\_soller]()
+- [X/Twitter @redox_os]()
+- [X/Twitter @jeremy_soller]()
+- [Hacker News]()
 -->
