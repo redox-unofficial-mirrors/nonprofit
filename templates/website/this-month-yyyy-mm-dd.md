@@ -4,7 +4,8 @@ author = "Ribbon and Ron Williams"
 date = "yyyy-mm-dd"
 +++
 
-(Month) was a very exciting month for Redox! Here's all the latest news.
+Redox OS is a Unix-like general-purpose microkernel-based operating system
+written in Rust. (Month) was a very exciting month for Redox! Here's all the latest news.
 
 ## Donate to Redox
 
