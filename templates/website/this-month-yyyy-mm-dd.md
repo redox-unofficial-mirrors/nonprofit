@@ -15,6 +15,17 @@ If you would like to support Redox, please consider donating or buying some merc
 - [Patreon](https://www.patreon.com/redox_os)
 - [Merch](https://redox-os.creator-spring.com/)
 
+## How To Test The Changes
+
+To test the changes of this month download the `server` or `desktop` variants of the [daily images](https://static.redox-os.org/img/).
+
+(Use the `server` variant for a terminal interface and the `desktop` variant for a graphical interface, if the `desktop` variant doesn't work use the `server` variant)
+
+- If you want to test in a virtual machine use the "harddrive" images
+- If you want to test on real hardware use the "livedisk" images
+
+Sometimes the daily images are outdated and you need to build Redox from source, to know how to do this read the [Building Redox](https://doc.redox-os.org/book/podman-build.html) page.
+
 ## Join us on Matrix Chat
 
 If you want to contribute, give feedback or just listen in to the conversation,
@@ -32,6 +43,5 @@ Here are some links to discussion about this news post:
 - [Reddit /r/redox]()
 - [Reddit /r/rust]()
 - [X/Twitter @redox_os]()
-- [X/Twitter @jeremy_soller]()
 - [Hacker News]()
 -->
