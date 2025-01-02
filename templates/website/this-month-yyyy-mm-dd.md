@@ -43,5 +43,4 @@ Here are some links to discussion about this news post:
 - [Reddit /r/redox]()
 - [Reddit /r/rust]()
 - [X/Twitter @redox_os]()
-- [Hacker News]()
 -->
