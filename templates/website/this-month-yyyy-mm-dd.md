@@ -32,6 +32,13 @@ If you want to contribute, give feedback or just listen in to the conversation,
 join us on [Matrix Chat](https://matrix.to/#/#redox-join:matrix.org).
 
 <!--
+Image HTML Code
+
+<a href="/img/screenshot/image-name.png"><img class="img-responsive" alt="Description" src="/img/screenshot/image-name.png"/></a>
+
+-->
+
+<!--
 ## Discussion
 
 Here are some links to discussion about this news post:
