@@ -15,6 +15,34 @@ If you would like to support Redox, please consider donating or buying some merc
 - [Patreon](https://www.patreon.com/redox_os)
 - [Merch](https://redox-os.creator-spring.com/)
 
+## Kernel Improvements
+
+
+
+## Driver Improvements
+
+
+
+## System Improvements
+
+
+
+## Relibc Improvements
+
+
+
+## Programs
+
+
+
+## Build System Improvements
+
+
+
+## Documentation Improvements
+
+
+
 ## How To Test The Changes
 
 To test the changes of this month download the `server` or `desktop` variants of the [daily images](https://static.redox-os.org/img/).
