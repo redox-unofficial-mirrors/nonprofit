@@ -31,7 +31,7 @@ If you would like to support Redox, please consider donating or buying some merc
 
 
 
-## Networking Improvements
+## Netoworking Improvements
 
 
 
