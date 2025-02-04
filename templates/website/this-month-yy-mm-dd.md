@@ -60,7 +60,8 @@ To test the changes of this month download the `server` or `desktop` variants of
 - If you want to test in a virtual machine use the "harddrive" images
 - If you want to test on real hardware use the "livedisk" images
 
-Sometimes the daily images are outdated and you need to build Redox from source, to know how to do this read the [Building Redox](https://doc.redox-os.org/book/podman-build.html) page.
+Sometimes the daily images are outdated and you need to build Redox from source.
+For instructions on how to do this, read the [Building Redox](https://doc.redox-os.org/book/podman-build.html) page.
 
 ## Join us on Matrix Chat
 
