@@ -74,13 +74,7 @@ If you want to contribute, give feedback or just listen in to the conversation,
 join us on [Matrix Chat](https://matrix.to/#/#redox-join:matrix.org).
 
 <!--
-Image HTML Code
 
-<a href="/img/screenshot/image-name.png"><img class="img-responsive" alt="Description" src="/img/screenshot/image-name.png"/></a>
-
--->
-
-<!--
 ## Discussion
 
 Here are some links to discussion about this news post:
@@ -92,4 +86,23 @@ Here are some links to discussion about this news post:
 - [Reddit /r/redox]()
 - [Reddit /r/rust]()
 - [X/Twitter @redox_os]()
+
+-->
+
+<!--
+
+The following template is for screenshots or photos
+
+<a href="/img/screenshot/image-name.png"><img class="img-responsive" alt="Description" src="/img/screenshot/image-name.png"/></a>
+
+-->
+
+<!--
+
+The following template is for YouTube videos
+
+## Title
+
+<iframe width="800" height="640" src="insert-the-video-embed-link-here" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 -->
