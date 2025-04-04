@@ -1,7 +1,7 @@
 # Redox OS Nonprofit
 
 The Redox OS nonprofit corporation, incorporated in Colorado, EIN 92-2297602, is
-governed by a volunteer board of directors that as of February 14, 2023,
+governed by a volunteer board of directors that
 consists of the following voting officers:
 
 - Ron Williams, acting as President, tasked with directing the meetings of the
@@ -31,10 +31,10 @@ corporation:
 
 ### Term Of Office
 
-- Ron Williams (President) - January, 2024 until January, 2025.
-- Jeremy Soller (Treasurer and Vice President) - January, 2024 until January, 2025.
-- Alberto Souza (Secretary) - January, 2024 until January, 2025.
-- Jacob Schneider (Director) - January, 2024 until January, 2025.
+- Ron Williams (President) - January, 2025 until January, 2026.
+- Jeremy Soller (Treasurer and Vice President) - January, 2025 until January, 2026.
+- Alberto Souza (Secretary) - January, 2025 until January, 2026.
+- Jacob Schneider (Director) - January, 2025 until January, 2026.
 
 ### Timezones
 
@@ -45,8 +45,9 @@ corporation:
 
 ### Board Meeting Pattern
 
-All board meetings occurs within the four quarters of each year, excluding emergency meetings of course.
+Board meetings will be held in each quarter of the year, with emergency or additional meetings when required.
 
 ### Board Meeting Call
 
-We use the Jitsi Meet technology inside the Board room on Matrix, the minutes are recorded with video and audio.
+We use the Jitsi Meet technology inside the [Board room on Matrix](https://matrix.to/#/#redox-board:matrix.org).
+The meetings are recorded with audio, and video when needed, and are published on the [Redox YouTube](https://www.youtube.com/@RedoxOS) channel.
