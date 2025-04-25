@@ -15,20 +15,45 @@ If you would like to support Redox, please consider donating or buying some merc
 - [Patreon](https://www.patreon.com/redox_os)
 - [Merch](https://redox-os.creator-spring.com/)
 
-<!--
+## Kernel Improvements
 
 - (kernel) 
-- (drivers) 
-- (system) 
-- (relibc) 
-- (net) 
-- (redoxfs) 
-- (fs) 
-- (programs) 
-- (build-system) 
-- (doc) 
 
--->
+## Driver Improvements
+
+- (drivers) 
+
+## System Improvements
+
+- (system) 
+
+## Relibc Improvements
+
+- (relibc) 
+
+## Networking Improvements
+
+- (net) 
+
+## RedoxFS Improvements
+
+- (redoxfs) 
+
+## Filesystem Improvements
+
+- (fs) 
+
+## Programs
+
+- (programs) 
+
+## Build System Improvements
+
+- (build-system) 
+
+## Documentation Improvements
+
+- (doc) 
 
 ## How To Test The Changes
 
