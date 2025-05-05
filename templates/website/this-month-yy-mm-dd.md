@@ -83,8 +83,8 @@ join us on [Matrix Chat](https://matrix.to/#/#redox-join:matrix.org).
 
 Here are some links to discussion about this news post:
 
-- [Fosstodon @redox]()
-- [Fosstodon @soller]()
+- [floss.social @redox]()
+- [floss.social @soller]()
 - [Patreon]()
 - [Phoronix]()
 - [Reddit /r/redox]()
