@@ -25,7 +25,7 @@ The board of directors is elected annually. The current board of directors consi
 Ron Williams - President and Director since June 21, 2023
 Jeremy Soller - Vice President and Director since June 21, 2023
 Alberto Souza - Secretary and Director since June 21, 2023
-Jacob Schneider - Director since January 23, 2024
+Mathew John Roberts - Director since August 4, 2025
 Jacob Lorentzon - Non-voting member since June 21, 2023
 
 ### Meetings and Decisions of the Board
@@ -83,7 +83,7 @@ parties that are sanctioned by the US government.
 
 ## Community Management
 
-The Redox OS community collaborates via Redox OS GitLab and the Redox Matrix space,
+The Redox OS community collaborates via Redox OS GitLab and the [Redox Matrix space](https://matrix.to/#/#redox-join:matrix.org),
 which are moderated and managed by the community management team.
 Redox OS follows the [Rust Code of Conduct](https://www.rust-lang.org/policies/code-of-conduct).
 
@@ -99,7 +99,6 @@ or can suspend or bar members who violate the code of conduct.
 The current Matrix moderators are:
 
 - Alberto Souza
-- Jacob Schneider
 - Mathew John Roberts
 - Ron Williams
 - Jeremy Soller
