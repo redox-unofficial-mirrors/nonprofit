@@ -22,11 +22,11 @@ the Bylaws take precedence.
 
 The board of directors is elected annually. The current board of directors consists of:
 
-Ron Williams - President and Director since June 21, 2023
-Jeremy Soller - Vice President and Director since June 21, 2023
-Alberto Souza - Secretary and Director since June 21, 2023
-Mathew John Roberts - Director since August 4, 2025
-Jacob Lorentzon - Non-voting member since June 21, 2023
+- Ron Williams - President and Director since June 21, 2023
+- Jeremy Soller - Vice President and Director since June 21, 2023
+- Alberto Souza - Secretary and Director since June 21, 2023
+- Mathew John Roberts - Director since August 4, 2025
+- Jacob Lorentzon - Non-voting member since June 21, 2023
 
 ### Meetings and Decisions of the Board
 
@@ -156,7 +156,7 @@ but can do so when circumstances require it.
 Other than some specific repositories, the following are the owners and maintainers
 of the main repositories in the `redox-os` namespace:
 
-Jeremy Soller - Owner and Maintainer for all repositories
-Jacob Lorentzon - Maintainer for development repositories
-Alberto Souza - Maintainer for documentation and website repositories, alternate maintainer for development repositories
-Ron Williams - Alternate maintainer for all repositories
+- Jeremy Soller - Owner and Maintainer for all repositories
+- Jacob Lorentzon - Maintainer for development repositories
+- Alberto Souza - Maintainer for documentation and website repositories, alternate maintainer for development repositories
+- Ron Williams - Alternate maintainer for all repositories
