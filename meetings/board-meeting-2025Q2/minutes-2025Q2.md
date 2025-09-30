@@ -92,7 +92,7 @@ so there is funding for a full-time developer.
 We will be able to use that money to fund a developer to help us get to "Alpha-ready" status.
 
 The plan was to hire one developer for cloud-related projects in the short term,
-and additional developer for similar work in a few monts,
+and additional developer for similar work in a few months,
 and a third developer for self-hosting and performance.
 
 We have been advertising that we have a position available.
