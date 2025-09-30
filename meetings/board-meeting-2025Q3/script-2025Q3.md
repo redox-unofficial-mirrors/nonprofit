@@ -73,13 +73,22 @@ It is not strictly required, and is something I am doing because I believe
 it will eventually be important, so I want to establish a history of reports.
 I still intend to complete it.
 
-I also don't have a complete financial summary right now.
+Our current bank balance is $19,846.43.
 
-Our Bitcoin balance is 0.0080.
+Our Bitcoin balance is 0.0080, which is about $917.57.
 Our Ethereum balances are
 - 0.1651 ETH, or $680
 - 2,200 USDC
 - 1,642 RAD, or $1,013
+
+Our Teespring balance is $130.75.
+
+The credit card balance is $2,365.20 debt.
+
+In addition, there is 6,000 Euros to be claimed from NLnet.
+That's work that is completed.
+
+There is another 3,000 Euros in work that is waiting to finalized, so not quite complete.
 
 Ron: Are there any questions about the financial status?
 
