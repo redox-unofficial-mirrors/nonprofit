@@ -95,9 +95,17 @@ Here are some links to discussion about this news post:
 
 <!--
 
-The following template is for screenshots or photos
+The following template is for screenshots
 
-<a href="/img/screenshot/image-name.png"><img class="img-responsive" alt="Description" src="/img/screenshot/image-name.png"/></a>
+<img src="/img/screenshot/file-name.type" class="img-responsive"/>
+
+-->
+
+<!--
+
+The following template is for hardware photos
+
+<img src="/img/hardware/file-name.type" class="img-responsive"/>
 
 -->
 
