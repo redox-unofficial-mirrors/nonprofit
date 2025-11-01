@@ -6,13 +6,6 @@ date = "yyyy-mm-dd"
 
 Redox OS is an Unix-like general-purpose microkernel-based operating system written in Rust.
 
-<!--
-Image HTML Code
-
-<a href="/img/screenshot/image-name.png"><img class="img-responsive" alt="Description" src="/img/screenshot/image-name.png"/></a>
-
--->
-
 ## Overview
 
 The version x.y.z is packed with new features, improvements, bug fixes and cleanup. 
