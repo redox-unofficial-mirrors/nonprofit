@@ -25,11 +25,11 @@ If you would like to support Redox, please consider donating or buying some merc
 
 ## System Improvements
 
-- (system) 
+- (sys) 
 
 ## Relibc Improvements
 
-- (relibc) 
+- (libc) 
 
 ## Networking Improvements
 
@@ -39,17 +39,13 @@ If you would like to support Redox, please consider donating or buying some merc
 
 - (redoxfs) 
 
-## Filesystem Improvements
-
-- (fs) 
-
 ## Programs
 
 - (programs) 
 
 ## Build System Improvements
 
-- (build-system) 
+- (build) 
 
 ## Documentation Improvements
 
