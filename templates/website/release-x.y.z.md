@@ -4,7 +4,7 @@ author = "Ribbon, Ron Williams and Jeremy Soller"
 date = "yyyy-mm-dd"
 +++
 
-Redox OS is an Unix-like general-purpose microkernel-based operating system written in Rust.
+Redox OS is a complete Unix-like general-purpose microkernel-based operating system written in Rust.
 
 ## Overview
 

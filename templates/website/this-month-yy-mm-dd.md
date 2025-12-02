@@ -4,7 +4,7 @@ author = "Ribbon and Ron Williams"
 date = "yyyy-mm-dd"
 +++
 
-Redox OS is a Unix-like general-purpose microkernel-based operating system
+Redox OS is a complete Unix-like general-purpose microkernel-based operating system
 written in Rust. (Month) was a very exciting month for Redox! Here's all the latest news.
 
 ## Donate to Redox
