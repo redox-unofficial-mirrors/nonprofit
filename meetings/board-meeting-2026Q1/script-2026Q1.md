@@ -233,8 +233,13 @@ If anyone has anything to report on these items, please let me know.
 - Coordinating Contributors - I have not yet tried to organize any team projects.
 Action: Ron to try to use GitLab Projects.
 - Website - Our website needs more content review.
-Action: Ron to review add additional links such as Careers, Governance, and such.
+Action: Ron to review, add additional links such as Careers, Governance, and such.
 - 2024/2025 Financials - Action: Ron to complete.
+
+Additional action items from last meeting:
+Action: Ron to update the job description.
+Action: Ron to reach out to the creator of Ethereum, Vitalik Buterin,
+who has been funding projects that match his interests.
 
 I would also like to add an action item, to have a policy on gen-AI.
 Jeremy, can I leave that with you?
