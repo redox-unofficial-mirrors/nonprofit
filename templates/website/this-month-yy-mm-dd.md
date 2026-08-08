@@ -93,7 +93,7 @@ Here are some links to discussion about this news post:
 
 The following template is for screenshots
 
-<img src="/img/screenshot/file-name.type" class="img-responsive"/>
+<img src="/img/screenshot/file-name.type" class="img-responsive" alt=""/>
 
 -->
 
@@ -101,7 +101,7 @@ The following template is for screenshots
 
 The following template is for hardware photos
 
-<img src="/img/hardware/file-name.type" class="img-responsive"/>
+<img src="/img/hardware/file-name.type" class="img-responsive" alt=""/>
 
 -->
 
