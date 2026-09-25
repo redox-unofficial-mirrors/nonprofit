@@ -68,6 +68,22 @@ Read the following pages to learn how to use the images in a virtual machine or 
 Sometimes the daily images are outdated and you need to build Redox from source.
 For instructions on how to do this, read the [Building Redox](https://doc.redox-os.org/book/podman-build.html) page.
 
+### Programs
+
+To test the changes on applications and libraries, see if the wanted program is available in the following lists and run the following command to install them: `sudo pkg install package-name`
+
+- [x86-64 packages](https://static.redox-os.org/pkg/x86_64-unknown-redox/)
+- [ARM64 packages](https://static.redox-os.org/pkg/aarch64-unknown-redox/)
+- [RISC-V packages](https://static.redox-os.org/pkg/riscv64gc-unknown-redox/)
+- [i586 packages](https://static.redox-os.org/pkg/i586-unknown-redox/)
+
+There's also a package web interface if you want detailed package information:
+
+- [x86-64 packages](https://static.redox-os.org/web/x86_64-unknown-redox/)
+- [ARM64 packages](https://static.redox-os.org/web/aarch64-unknown-redox/)
+- [RISC-V packages](https://static.redox-os.org/web/riscv64gc-unknown-redox/)
+- [i586 packages](https://static.redox-os.org/web/i586-unknown-redox/)
+
 ## Join us on Matrix Chat
 
 If you want to contribute, give feedback or just listen in to the conversation,
