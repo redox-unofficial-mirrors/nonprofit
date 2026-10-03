@@ -21,7 +21,7 @@ If you would like to support Redox, please consider donating or buying some merc
 
 ## Driver Improvements
 
-- (drivers) 
+- (driver) 
 
 ## System Improvements
 
@@ -37,7 +37,7 @@ If you would like to support Redox, please consider donating or buying some merc
 
 ## RedoxFS Improvements
 
-- (redoxfs) 
+- (rfs) 
 
 ## Programs
 
